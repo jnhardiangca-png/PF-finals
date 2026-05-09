@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Task Manager</h1>
+            <button id="dark-mode-toggle">Toggle Dark Mode</button>
+        </header>
+        <div class="controls">
+            <form id="task-form">
+                <input type="text" id="task-input" placeholder="Enter a new task" required>
+                <select id="category-select">
+                    <option value="">Select Category</option>
+                </select>
+                <select id="priority-select">
+                    <option value="low">Low Priority</option>
+                    <option value="medium">Medium Priority</option>
+                    <option value="high">High Priority</option>
+                </select>
+                <button type="submit">Add Task</button>
+            </form>
+            <div class="filters">
+                <input type="text" id="search-input" placeholder="Search tasks...">
+                <select id="filter-category">
+                    <option value="">All Categories</option>
+                </select>
+                <button id="export-btn">Export Tasks</button>
+            </div>
+        </div>
+        <div class="counters">
+            <span id="total-count">Total: 0</span>
+            <span id="completed-count">Completed: 0</span>
+            <span id="pending-count">Pending: 0</span>
+        </div>
+        <div id="notification" class="notification hidden"></div>
+        <div id="loading" class="loading hidden">Loading...</div>
+        <ul id="task-list"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
